@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: #0f0c29;
+        overflow: hidden;
+        width: 1080px;
+        height: 1920px;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: linear-gradient(160deg, #0f0c29 0%, #302b63 55%, #1a1040 100%);
+      }
+
+      /* Ambient orbs */
+      .orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(90px);
+        pointer-events: none;
+      }
+      .orb-1 {
+        width: 500px; height: 500px;
+        background: #8c5fff;
+        opacity: 0.28;
+        top: -100px; left: -100px;
+      }
+      .orb-2 {
+        width: 600px; height: 600px;
+        background: #00d4ff;
+        opacity: 0.22;
+        bottom: -150px; right: -150px;
+      }
+      .orb-3 {
+        width: 400px; height: 400px;
+        background: #ff6b9d;
+        opacity: 0.15;
+        top: 40%; left: -80px;
+      }
+
+      /* Floating particles */
+      .particle {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.3;
+        animation: float 6s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0) scale(1); opacity: 0.3; }
+        50% { transform: translateY(-30px) scale(1.2); opacity: 0.6; }
+      }
+
+      /* Logo */
+      .logo-svg {
+        width: 210px;
+        height: auto;
+        filter: drop-shadow(0 0 40px rgba(0, 212, 255, 0.8));
+      }
+
+      /* Gradient text utility */
+      .gradient-text {
+        background: linear-gradient(135deg, #00d4ff, #8c5fff, #ff6b9d, #ffd700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .gradient-problem {
+        background: linear-gradient(135deg, #ff6b9d, #ffd700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .gradient-action {
+        background: linear-gradient(135deg, #00d4ff, #8c5fff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      /* Scene 1: Hook */
+      .scene-hook {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 100px 80px;
+      }
+      .hook-logo { margin-bottom: 80px; }
+      .hook-text {
+        font-size: 68px;
+        font-weight: 700;
+        text-align: center;
+        line-height: 1.2;
+        color: #fff;
+        text-shadow: 0 0 50px rgba(0, 212, 255, 0.4);
+      }
+      .hook-highlight {
+        font-size: 84px;
+        font-weight: 900;
+        display: block;
+        margin-top: 30px;
+      }
+
+      /* Scene 2: Problem */
+      .scene-problem {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 100px 60px;
+      }
+      .problem-text {
+        font-size: 92px;
+        font-weight: 900;
+        text-align: center;
+        line-height: 1.15;
+        color: #fff;
+        text-shadow: 0 0 60px rgba(255, 107, 157, 0.5);
+      }
+      .problem-highlight {
+        font-size: 110px;
+        font-weight: 900;
+        display: block;
+        margin-top: 30px;
+        line-height: 1.1;
+      }
+
+      /* Scene 3: Solution - Templates */
+      .scene-solution {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 80px 40px 40px;
+      }
+      .solution-title {
+        position: absolute;
+        top: 72px;
+        z-index: 10;
+        font-size: 68px;
+        font-weight: 900;
+        color: #00d4ff;
+        text-align: center;
+        text-shadow: 0 0 50px rgba(0, 212, 255, 0.6);
+      }
+      .template-container {
+        position: relative;
+        width: 1000px;
+        height: 1500px;
+        margin-top: 120px;
+      }
+      .template-card {
+        position: absolute;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 30px 90px rgba(0,0,0,0.7);
+        border: 4px solid rgba(255,255,255,0.2);
+      }
+      .template-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* Scene 4: CTA */
+      .scene-cta {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 100px 80px 80px;
+      }
+      .cta-logo { margin-bottom: 60px; }
+      .cta-title {
+        font-size: 88px;
+        font-weight: 900;
+        text-align: center;
+        line-height: 1.15;
+        margin-bottom: 40px;
+        margin-top: 40px;
+      }
+      .cta-sub {
+        font-size: 44px;
+        color: #fff;
+        text-align: center;
+        margin-bottom: 80px;
+        font-weight: 400;
+      }
+      .cta-button {
+        background: linear-gradient(135deg, #00d4ff, #8c5fff);
+        padding: 46px 108px;
+        border-radius: 100px;
+        font-size: 54px;
+        font-weight: 800;
+        color: #fff;
+        text-decoration: none;
+        letter-spacing: 1px;
+        box-shadow: 0 20px 60px rgba(0,212,255,0.55), 0 0 0 4px rgba(255,255,255,0.14);
+        margin-bottom: 50px;
+      }
+      .cta-url {
+        font-size: 42px;
+        color: rgba(255,255,255,0.7);
+        font-weight: 300;
+        letter-spacing: 4px;
+      }
+
+      /* Neon border */
+      .neon-border {
+        position: absolute;
+        inset: 0;
+        border: 4px solid transparent;
+        border-image: linear-gradient(135deg, #00d4ff, #8c5fff, #ff6b9d, #ffd700) 1;
+        pointer-events: none;
+        opacity: 0.3;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="creativebooth-promo-v2" data-start="0" data-width="1080" data-height="1920">
+
+      <!-- Ambient orbs -->
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+
+      <!-- Floating particles -->
+      <div class="particle" style="width: 8px; height: 8px; background: #00d4ff; top: 10%; left: 20%; animation-delay: 0s;"></div>
+      <div class="particle" style="width: 6px; height: 6px; background: #8c5fff; top: 30%; left: 80%; animation-delay: 1s;"></div>
+      <div class="particle" style="width: 10px; height: 10px; background: #ff6b9d; top: 60%; left: 15%; animation-delay: 2s;"></div>
+      <div class="particle" style="width: 5px; height: 5px; background: #ffd700; top: 80%; left: 70%; animation-delay: 3s;"></div>
+      <div class="particle" style="width: 7px; height: 7px; background: #00d4ff; top: 45%; left: 50%; animation-delay: 4s;"></div>
+
+      <!-- Scene 1: Hook (0-3s) -->
+      <div class="scene-hook clip" id="scene-hook" data-start="0" data-duration="3" data-track-index="0">
+        <img class="logo-svg hook-logo" src="assets/logo/CreativeBooth_logo.svg" alt="CreativeBooth Logo" />
+        <div class="hook-text">
+          Tired of spending
+          <span class="gradient-text hook-highlight">hours designing<br/>event templates?</span>
+        </div>
+      </div>
+
+      <!-- Scene 2: Problem (3-7s) -->
+      <div class="scene-problem clip" id="scene-problem" data-start="3" data-duration="4" data-track-index="1">
+        <div class="problem-text">
+          Most tools make you
+          <span class="gradient-problem problem-highlight">wait days<br/>for delivery</span>
+        </div>
+      </div>
+
+      <!-- Scene 3: Solution - Templates (7-13s) -->
+      <div class="scene-solution clip" id="scene-solution" data-start="7" data-duration="6" data-track-index="2">
+        <div class="solution-title">We deliver in seconds ✓</div>
+        <div class="template-container">
+          <!-- Template positions set via JS for correct dimensions -->
+          <div class="template-card" id="tpl-1" style="left:20px; top:380px; width:300px; height:450px;"></div>
+          <div class="template-card" id="tpl-2" style="left:520px; top:320px; width:480px; height:320px;"></div>
+          <div class="template-card" id="tpl-3" style="left:45px; top:870px; width:460px; height:307px;"></div>
+          <div class="template-card" id="tpl-4" style="left:700px; top:760px; width:300px; height:450px;"></div>
+          <div class="template-card" id="tpl-5" style="left:200px; top:1380px; width:480px; height:320px;"></div>
+        </div>
+      </div>
+
+      <!-- Scene 4: CTA (13-16s) -->
+      <div class="scene-cta clip" id="scene-cta" data-start="13" data-duration="3" data-track-index="3">
+        <img class="logo-svg cta-logo" id="logo-cta" src="assets/logo/CreativeBooth_logo.svg" alt="CreativeBooth Logo" />
+        <div class="cta-title gradient-text">Create & Download<br/>in Seconds</div>
+        <div class="cta-sub">Professional templates<br/>with perfect transparency</div>
+        <div class="cta-button" id="cta-btn">Try It Free</div>
+        <div class="cta-url">creativebooth.tools</div>
+      </div>
+
+      <!-- Scene 5: Logo Reveal (16-21s) -->
+      <video id="logo-reveal-video" class="clip" data-start="16" data-duration="5" data-track-index="4" muted playsinline
+        src="assets/logo_reveal/Logo_Reveal_9-16.mp4"
+        style="position: absolute; width: 100%; height: 100%; object-fit: cover; z-index: 10;"
+      ></video>
+
+      <!-- Voiceover Audio Tracks -->
+      <audio id="voice-hook" data-start="0" data-duration="3" data-track-index="5" src="assets/voice/hook.wav"></audio>
+      <audio id="voice-problem" data-start="3" data-duration="4" data-track-index="6" src="assets/voice/problem.wav"></audio>
+      <audio id="voice-solution" data-start="7" data-duration="6" data-track-index="7" src="assets/voice/solution.wav"></audio>
+      <audio id="voice-cta" data-start="13" data-duration="3" data-track-index="8" src="assets/voice/cta.wav"></audio>
+
+      <!-- Background Music -->
+      <audio id="bg-music" data-start="0" data-duration="21" data-track-index="9" src="assets/bg_audio/energetic_saas.wav" data-volume="0.15" loop></audio>
+
+      <div class="neon-border"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script>
+      // Load template images dynamically
+      const templates = [
+        { id: "tpl-1", src: "assets/templates/portrait/1200x1800_21birthday_girl.png" },
+        { id: "tpl-2", src: "assets/templates/landscape/1800x1200_halloween.png" },
+        { id: "tpl-3", src: "assets/templates/landscape/1800x1200_enchanted_forest_birthday.png" },
+        { id: "tpl-4", src: "assets/templates/portrait/1200x1800_young_woman_birthday.png" },
+        { id: "tpl-5", src: "assets/templates/landscape/1800x1200_christmas2.png" },
+      ];
+      templates.forEach(({ id, src }) => {
+        const img = document.createElement("img");
+        img.src = src;
+        img.alt = "";
+        img.style.cssText = "width:100%;height:100%;object-fit:cover;display:block;";
+        document.getElementById(id).appendChild(img);
+      });
+
+      const tl = gsap.timeline({ paused: true });
+
+      // Scene 1: Hook animations
+      tl.from(".scene-hook .hook-logo", { opacity: 0, y: -80, scale: 0.7, duration: 0.6, ease: "back.out(1.7)" }, 0.2);
+      tl.from(".hook-text", { opacity: 0, y: 100, duration: 0.8, ease: "power3.out" }, 0.6);
+      tl.from(".hook-highlight", { opacity: 0, scale: 0.6, duration: 0.7, ease: "back.out(1.7)" }, 1.2);
+
+      // Scene 2: Problem animations
+      tl.from(".scene-problem .problem-text", { opacity: 0, y: 80, duration: 0.8, ease: "power3.out" }, 3.3);
+      tl.from(".problem-highlight", { opacity: 0, scale: 0.6, duration: 0.8, ease: "back.out(1.7)" }, 3.8);
+
+      // Scene 3: Solution - Template scatter with fromTo
+      tl.from(".scene-solution .solution-title", { opacity: 0, scale: 0.5, duration: 0.5, ease: "back.out" }, 7.2);
+
+      // Template 1 (portrait 300x450): from top-left
+      tl.fromTo("#tpl-1",
+        { x: -700, y: -650, rotation: -58, scale: 0.2, opacity: 0 },
+        { x: 0, y: 0, rotation: -12, scale: 1, opacity: 1, duration: 0.85, ease: "power3.out" },
+        7.8
+      );
+      // Template 2 (landscape 480x320): from top-right
+      tl.fromTo("#tpl-2",
+        { x: 750, y: -580, rotation: 52, scale: 0.2, opacity: 0 },
+        { x: 0, y: 0, rotation: 8, scale: 1, opacity: 1, duration: 0.85, ease: "power3.out" },
+        8.25
+      );
+      // Template 3 (landscape 460x307): from bottom-left
+      tl.fromTo("#tpl-3",
+        { x: -650, y: 650, rotation: -48, scale: 0.2, opacity: 0 },
+        { x: 0, y: 0, rotation: -5, scale: 1, opacity: 1, duration: 0.85, ease: "power3.out" },
+        8.7
+      );
+      // Template 4 (portrait 300x450): from bottom-right
+      tl.fromTo("#tpl-4",
+        { x: 650, y: 600, rotation: 46, scale: 0.2, opacity: 0 },
+        { x: 0, y: 0, rotation: 15, scale: 1, opacity: 1, duration: 0.85, ease: "power3.out" },
+        9.15
+      );
+      // Template 5 (landscape 480x320): from bottom-center
+      tl.fromTo("#tpl-5",
+        { x: 0, y: 800, rotation: -20, scale: 0.2, opacity: 0 },
+        { x: 0, y: 0, rotation: 10, scale: 1, opacity: 1, duration: 0.85, ease: "power3.out" },
+        9.6
+      );
+
+      // Gentle float after landing
+      tl.to("#tpl-1", { y: "+=14", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 10.8);
+      tl.to("#tpl-2", { y: "-=12", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 11);
+      tl.to("#tpl-3", { y: "+=16", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 11.2);
+      tl.to("#tpl-4", { y: "-=10", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 11.4);
+      tl.to("#tpl-5", { y: "+=18", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 11.6);
+
+      // Scene 4: CTA animations
+      tl.from(".scene-cta .cta-logo", { opacity: 0, y: -60, scale: 0.7, duration: 0.5, ease: "back.out" }, 13.2);
+      tl.from(".cta-title", { opacity: 0, scale: 0.6, duration: 0.6, ease: "back.out" }, 13.6);
+      tl.from(".cta-sub", { opacity: 0, y: 40, duration: 0.5 }, 14);
+      tl.from("#cta-btn", { opacity: 0, y: 60, scale: 0.8, duration: 0.6, ease: "back.out(1.7)" }, 14.4);
+      tl.from(".cta-url", { opacity: 0, duration: 0.4 }, 14.8);
+
+      // CTA button pulse
+      tl.to("#cta-btn", { scale: 1.06, duration: 0.26, yoyo: true, repeat: 3, ease: "power2.inOut" }, 15.4);
+
+      // Scene 5: Logo reveal
+      tl.from("#logo-reveal-video", { opacity: 0, duration: 0.5 }, 16);
+
+      // Extend timeline to 21s
+      tl.set({}, {}, 21);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["creativebooth-promo-v2"] = tl;
+    </script>
+  </body>
+</html>

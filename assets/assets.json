@@ -1,0 +1,296 @@
+{
+  "project": "creativebooth-videos",
+  "assets": {
+    "logo_reveal": {
+      "file": "logo_reveal/Logo_Reveal_9-16.mp4",
+      "type": "video",
+      "format": "9:16",
+      "duration_seconds": 5
+    },
+    "templates": [
+      {
+        "file": "templates/landscape/1800x1200_wedding_nancy_esteban.png",
+        "filename": "1800x1200_wedding_nancy_esteban.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "wedding nancy esteban",
+        "tags": [
+          "wedding",
+          "nancy",
+          "esteban"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_wedding_nancy_esteban.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_quince.png",
+        "filename": "1800x1200_quince.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "quince",
+        "tags": [
+          "quince"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_quince.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_13birthday_girl.png",
+        "filename": "1800x1200_13birthday_girl.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "13birthday girl",
+        "tags": [
+          "13birthday",
+          "girl"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_13birthday_girl.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_christmas.png",
+        "filename": "1800x1200_christmas.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "christmas",
+        "tags": [
+          "christmas"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_christmas.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_quince2.png",
+        "filename": "1800x1200_quince2.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "quince2",
+        "tags": [
+          "quince2"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_quince2.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_sweet16.png",
+        "filename": "1800x1200_sweet16.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "sweet16",
+        "tags": [
+          "sweet16"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_sweet16.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_adult_birthday.png",
+        "filename": "1800x1200_adult_birthday.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "adult birthday",
+        "tags": [
+          "adult",
+          "birthday"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_adult_birthday.png"
+      },
+      {
+        "file": "templates/portrait/1200x1800_young_woman_birthday.png",
+        "filename": "1200x1800_young_woman_birthday.png",
+        "width": 1200,
+        "height": 1800,
+        "orientation": "portrait",
+        "aspect_ratio": "1200:1800",
+        "aspect_ratio_decimal": 0.667,
+        "occasion": "young woman birthday",
+        "tags": [
+          "young",
+          "woman",
+          "birthday"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/portrait/1200x1800_young_woman_birthday.png"
+      },
+      {
+        "file": "templates/portrait/1200x1800_21birthday_girl.png",
+        "filename": "1200x1800_21birthday_girl.png",
+        "width": 1200,
+        "height": 1800,
+        "orientation": "portrait",
+        "aspect_ratio": "1200:1800",
+        "aspect_ratio_decimal": 0.667,
+        "occasion": "21birthday girl",
+        "tags": [
+          "21birthday",
+          "girl"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/portrait/1200x1800_21birthday_girl.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_christmas2.png",
+        "filename": "1800x1200_christmas2.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "christmas2",
+        "tags": [
+          "christmas2"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_christmas2.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_teen_girl_birthday.png",
+        "filename": "1800x1200_teen_girl_birthday.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "teen girl birthday",
+        "tags": [
+          "teen",
+          "girl",
+          "birthday"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_teen_girl_birthday.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_halloween.png",
+        "filename": "1800x1200_halloween.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "halloween",
+        "tags": [
+          "halloween"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_halloween.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_sweet16_2.png",
+        "filename": "1800x1200_sweet16_2.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "sweet16 2",
+        "tags": [
+          "sweet16",
+          "2"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_sweet16_2.png"
+      },
+      {
+        "file": "templates/story/600x1800_christmas.png",
+        "filename": "600x1800_christmas.png",
+        "width": 600,
+        "height": 1800,
+        "orientation": "story",
+        "aspect_ratio": "600:1800",
+        "aspect_ratio_decimal": 0.333,
+        "occasion": "christmas",
+        "tags": [
+          "christmas"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/story/600x1800_christmas.png"
+      },
+      {
+        "file": "templates/landscape/1800x1200_enchanted_forest_birthday.png",
+        "filename": "1800x1200_enchanted_forest_birthday.png",
+        "width": 1800,
+        "height": 1200,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:1200",
+        "aspect_ratio_decimal": 1.5,
+        "occasion": "enchanted forest birthday",
+        "tags": [
+          "enchanted",
+          "forest",
+          "birthday"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x1200_enchanted_forest_birthday.png"
+      },
+      {
+        "file": "templates/landscape/1800x600_christmas.png",
+        "filename": "1800x600_christmas.png",
+        "width": 1800,
+        "height": 600,
+        "orientation": "landscape",
+        "aspect_ratio": "1800:600",
+        "aspect_ratio_decimal": 3.0,
+        "occasion": "christmas",
+        "tags": [
+          "christmas"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/landscape/1800x600_christmas.png"
+      },
+      {
+        "file": "templates/portrait/1200x1800_quince.png",
+        "filename": "1200x1800_quince.png",
+        "width": 1200,
+        "height": 1800,
+        "orientation": "portrait",
+        "aspect_ratio": "1200:1800",
+        "aspect_ratio_decimal": 0.667,
+        "occasion": "quince",
+        "tags": [
+          "quince"
+        ],
+        "full_path": "/Users/luna/creativebooth-videos/assets/templates/portrait/1200x1800_quince.png"
+      }
+    ]
+  },
+  "orientations": {
+    "portrait": {
+      "description": "Vertical templates, 2:3 ratio",
+      "ideal_for": [
+        "Instagram posts",
+        "Pinterest",
+        "print"
+      ]
+    },
+    "landscape": {
+      "description": "Horizontal templates, 3:2 ratio",
+      "ideal_for": [
+        "Facebook covers",
+        "widescreen displays",
+        "banners"
+      ]
+    },
+    "story": {
+      "description": "Full vertical, 1:3 ratio",
+      "ideal_for": [
+        "Instagram Stories",
+        "TikTok",
+        "YouTube Shorts backgrounds"
+      ]
+    },
+    "square": {
+      "description": "1:1 ratio",
+      "ideal_for": [
+        "Instagram feed",
+        "profile pictures"
+      ]
+    }
+  }
+}
